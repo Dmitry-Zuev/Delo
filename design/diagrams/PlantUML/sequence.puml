@@ -1,0 +1,24 @@
+@startuml
+
+skinparam defaultFontName Arial
+skinparam defaultFontSize 17
+skinparam dpi 190
+skinparam shadowing false
+skinparam backgroundColor white
+skinparam monochrome true
+skinparam ArrowThickness 1.3
+skinparam padding 6
+participant "Клиент Android" as A
+participant "Сервер Ktor" as K
+database PostgreSQL as P
+A -> K : POST /api/chat · вопрос и ключ
+K -> P : Проверить хеш и срок сеанса
+P --> K : Идентификатор владельца
+K -> P : SELECT сделок владельца
+P --> K : Карточки сделок
+K -> K : Рассчитать ответ
+K -> P : INSERT INTO turns
+K -> P : COMMIT
+P --> K : Изменения сохранены
+K --> A : 200 OK · вопрос и ответ
+@enduml

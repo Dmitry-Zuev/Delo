@@ -1,0 +1,46 @@
+@startuml
+!pragma layout smetana
+skinparam defaultFontName Arial
+skinparam defaultFontSize 17
+skinparam dpi 190
+skinparam shadowing false
+skinparam backgroundColor white
+skinparam monochrome true
+skinparam ArrowThickness 1.3
+skinparam padding 6
+hide empty members
+skinparam classAttributeIconSize 0
+class Desk {
+ + items, query, ids, turns
+ + search(text), commit(value)
+ + navigate(to), send(text)
+}
+interface Repository {
+ + login(), logout(), deals()
+ + save(), remove()
+ + ask(), chat()
+}
+class Remote {
+ - token, client, api
+ + deals(query), save(d), ask(text)
+}
+interface Api {
+ + register(), login(), logout()
+ + deals(), create(), edit(), delete()
+ + history(), ask()
+}
+class Deal {
+ + id, name, amount, due
+ + stage, note, active
+}
+class Turn {
+ + question, answer
+}
+Desk -right-> Repository : использует
+Repository <|.. Remote
+Remote --> Api : вызывает
+Desk --> "0..*" Deal
+Desk --> "0..*" Turn
+Api ..> Turn
+Api ..> Deal
+@enduml

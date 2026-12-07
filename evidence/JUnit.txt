@@ -1,0 +1,22 @@
+﻿ru.delo.HistoryTest   2 тестов, ошибок 0, пропущено 0
+  OK  newestFirst
+  OK  limit
+ru.delo.UiTest   1 тестов, ошибок 0, пропущено 0
+  OK  screens
+delo.BusinessTest   15 тестов, ошибок 0, пропущено 0
+  OK  shortPass
+  OK  summary
+  OK  overdue
+  OK  tomorrow
+  OK  invalidDate
+  OK  unknown
+  OK  yo
+  OK  note
+  OK  rank
+  OK  leapDay
+  OK  empty
+  OK  today
+  OK  normalize
+  OK  negative
+  OK  badStage
+Интерфейс — локальный Robolectric API 34 с данными фикстуры. REST проверен независимо с Ktor и PostgreSQL 16.4.

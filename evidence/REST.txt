@@ -1,0 +1,45 @@
+GET deals 401
+POST register 201
+POST register 409
+POST login 401
+POST login 200
+POST register 201
+POST deals 201
+POST deals 201
+POST deals 201
+POST deals 201
+POST deals 201
+POST deals 400
+POST deals 400
+GET deals?q=%D0%B4%D0%9E%D0%B3%D0%9E%D0%B2%D0%9E%D1%80 200
+GET deals 200
+PUT deals/1 404
+DELETE deals/1 404
+POST chat 200
+В работе — 3 на 270 000 ₽.
+Выиграно — 1 на 47 000 ₽.
+Просрочено — 1. Сроки указаны по Москве.
+POST chat 200
+Просрочено — 1 на 125 000 ₽.
+Вектор · 125 000 ₽ · 05.12.2026
+POST chat 200
+Контакты на сегодня — 1 на 80 000 ₽.
+Маяк · 80 000 ₽ · 06.12.2026
+POST chat 200
+Контакты на завтра — 1 на 65 000 ₽.
+Клён · 65 000 ₽ · 07.12.2026
+POST chat 200
+Поиск «клен» — 1 на 65 000 ₽.
+Клён · 65 000 ₽ · 07.12.2026
+POST chat 200
+Выиграно за всё время — 1 на 47 000 ₽.
+Сфера · 47 000 ₽ · 01.12.2026
+GET chat 200
+GET chat 200
+PUT deals/1 200
+POST chat 200
+DELETE deals/1 204
+GET deals 200
+POST logout 204
+GET deals 401
+PASS
